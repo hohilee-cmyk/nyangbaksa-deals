@@ -27,12 +27,12 @@ robots.txt            검색 로봇 허용
   "updated": "2026-12-17",
   "items": [
     {
-      "id": "moongpungji-sash-3m",
-      "name": "Perfectforyou 올라운드 창문 샷시 틈막이 문풍지 3m, 1개",
-      "price": 7900,
-      "origPrice": null,
-      "url": "https://link.coupang.com/a/jvz7kQrZeK",
-      "image": "assets/img/draft-strip.jpg",
+      "id": "schick-hydro5-handle-13-blades",
+      "name": "쉬크 하이드로5 오리지널 면도기 핸들 + 날 13p + 커버, 1세트, 13개입",
+      "price": 19900,
+      "origPrice": 26900,
+      "url": "https://link.coupang.com/a/jysvwurYyW",
+      "image": "assets/img/razor.jpg",
       "category": "생필품",
       "confirmedDate": "2026-12-16",
       "added": "2026-12-17",
