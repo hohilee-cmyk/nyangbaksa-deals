@@ -21,8 +21,6 @@
   var searchEl = document.getElementById('search');
   var sortEl = document.getElementById('sort');
   var chipsEl = document.getElementById('chips');
-  var todayDateEl = document.getElementById('today-date');
-  var todayNewEl = document.getElementById('today-new');
 
   /* ── 날짜·숫자 ─────────────────────────── */
 
@@ -38,16 +36,6 @@
   function isoToday() {
     var p = partsInKST(new Date());
     return p.year + '-' + p.month + '-' + p.day;
-  }
-
-  function todayLabel() {
-    try {
-      return new Intl.DateTimeFormat('ko-KR', {
-        timeZone: KST, year: 'numeric', month: 'long', day: 'numeric', weekday: 'long'
-      }).format(new Date());
-    } catch (e) {
-      return isoToday();
-    }
   }
 
   function won(n) {
@@ -173,12 +161,6 @@
       ? '전체 ' + total + '개'
       : total + '개 중 ' + visible.length + '개';
     countEl.textContent = label + (state.updated ? ' · ' + shortDate(state.updated) + ' 갱신' : '');
-
-    var fresh = 0;
-    for (var j = 0; j < state.items.length; j++) {
-      if (state.items[j].added === today) fresh++;
-    }
-    todayNewEl.textContent = '오늘 새로 넣은 ' + fresh + '개';
   }
 
   function setFilter(value, btn) {
@@ -193,6 +175,7 @@
   }
 
   /* ── 데이터 ────────────────────────────── */
+
 
   function load() {
     errorEl.hidden = true;
@@ -249,6 +232,70 @@
 
   document.getElementById('retry').addEventListener('click', load);
 
-  todayDateEl.textContent = todayLabel();
   load();
+
+  /* ── 오늘의 이야기 ──────────────────────── */
+  /* 히어로의 한 줄은 날짜가 아니라 그날 글의 도입 문장이다.
+     글 목록(posts/index.html)에서 가장 최근 글을 골라 그 글의 .post-lead 첫 문장을 넣는다.
+     새 글을 목록 맨 위에 올리면 홈도 자동으로 따라온다. */
+
+  function firstSentence(text) {
+    var t = String(text || '').replace(/\s+/g, ' ').trim();
+    if (!t) return '';
+    var cut = -1;
+    for (var i = 0; i < t.length; i++) {
+      if ((t[i] === '.' || t[i] === '?' || t[i] === '!') && t[i + 1] === ' ') { cut = i; break; }
+    }
+    if (cut === -1 && /[.?!]$/.test(t)) cut = t.length - 1;
+    if (cut > 0) t = t.slice(0, cut + 1);
+    if (t.length > 110) t = t.slice(0, 109).replace(/[\s,·]$/, '') + '…';
+    return t;
+  }
+
+  function updateStory() {
+    var link = document.getElementById('story');
+    var line = document.getElementById('story-line');
+    if (!link || !line || !window.fetch || !window.DOMParser) return;
+
+    var archiveURL = 'posts/index.html';
+    var postBase = new URL(archiveURL, location.href);
+
+    fetch(archiveURL, { cache: 'no-store' })
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.text();
+      })
+      .then(function (html) {
+        var doc = new DOMParser().parseFromString(html, 'text/html');
+        var cards = doc.querySelectorAll('.plist li a');
+        var newest = null, newestKey = '';
+        for (var i = 0; i < cards.length; i++) {
+          var d = cards[i].querySelector('.p-date');
+          var key = d ? d.textContent.replace(/[^0-9]/g, '').slice(0, 8) : '';
+          if (!newest || key > newestKey) { newest = cards[i]; newestKey = key; }
+        }
+        var href = newest && newest.getAttribute('href');
+        if (!href) throw new Error('no post in archive');
+        var postURL = new URL(href, postBase);
+        return fetch(postURL.href, { cache: 'no-store' }).then(function (res) {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.text().then(function (postHTML) {
+            return { url: postURL.href, html: postHTML };
+          });
+        });
+      })
+      .then(function (post) {
+        var doc = new DOMParser().parseFromString(post.html, 'text/html');
+        var lead = doc.querySelector('.post-lead');
+        var text = firstSentence(lead && lead.textContent);
+        if (!text) return;
+        line.textContent = text;
+        link.href = post.url;
+      })
+      .catch(function () {
+        /* 실패하면 HTML에 적어 둔 문장을 그대로 둔다. */
+      });
+  }
+
+  updateStory();
 })();

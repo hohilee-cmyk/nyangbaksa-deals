@@ -80,10 +80,77 @@ h1 {
 }
 
 .tagline {
-  margin: 0 0 10px;
+  margin: 0 0 12px;
   font-size: 13.5px;
   color: var(--ink-soft);
   opacity: .85;
+}
+
+/* 오늘의 이야기 — 날짜 대신 그날 글의 도입 한 줄 */
+
+.story {
+  display: block;
+  max-width: 33em;
+  margin: 0 auto 14px;
+  padding: 12px 15px 11px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  text-align: left;
+  text-decoration: none;
+  color: var(--ink-soft);
+}
+
+.story:hover { border-color: var(--brand); }
+
+.story-label {
+  display: block;
+  margin: 0 0 4px;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: -.1px;
+  color: var(--brand-dark);
+}
+
+.story-line {
+  display: block;
+  font-size: 14.5px;
+  line-height: 1.62;
+  word-break: keep-all;
+}
+
+.story-more {
+  display: block;
+  margin: 6px 0 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--brand-dark);
+}
+
+/* 상품 목록 앞의 작은 제목 */
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 960px;
+  margin: 22px auto 0;
+  padding: 0 14px 8px;
+}
+
+.section-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -.4px;
+  color: var(--ink);
+}
+
+.section-sub {
+  font-size: 12.5px;
+  color: var(--muted);
 }
 
 .today {

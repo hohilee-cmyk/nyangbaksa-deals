@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>냥박사 오늘의 특가 · 매일 바뀌는 생활용품 최저가</title>
-<meta name="description" content="매일 갱신되는 생활용품·식품 최저가 목록. 1만원대 이하 위주로, 직접 확인한 가격만 올립니다. 가격은 확인한 날짜를 함께 표시합니다.">
+<title>냥박사 오늘의 특가 · 매일 쓰는 살림 이야기와 특가</title>
+<meta name="description" content="매일 한 편씩 올라오는 살림 이야기와, 그 이야기에서 고른 생활용품 특가. 직접 확인한 가격만 올리고 확인한 날짜를 함께 표시합니다.">
 <meta name="theme-color" content="#ff6b2c">
 <!-- ADSENSE -->
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
-<meta property="og:title" content="냥박사 오늘의 특가 · 매일 바뀌는 생활용품 최저가">
-<meta property="og:description" content="매일 바뀌는 생활용품 최저가. 직접 확인한 가격만, 확인 날짜와 함께.">
+<meta property="og:title" content="냥박사 오늘의 특가 · 매일 쓰는 살림 이야기와 특가">
+<meta property="og:description" content="매일 한 편씩 올라오는 살림 이야기와, 그 이야기에서 고른 특가. 직접 확인한 가격만.">
 <meta property="og:site_name" content="냥박사 오늘의 특가">
 <meta property="og:url" content="https://hohilee-cmyk.github.io/nyangbaksa-deals/">
 <meta property="og:image" content="https://hohilee-cmyk.github.io/nyangbaksa-deals/assets/img/brand-strip.png">
@@ -26,10 +26,15 @@
   <div class="hero-inner">
     <img class="brand" src="assets/img/brand-strip.png" width="518" height="340" alt="냥박사와 심토리·마루·보리">
     <h1>냥박사 오늘의 특가</h1>
-    <p class="tagline">매일 바뀌는 생활용품 최저가 · 직접 확인한 가격만</p>
-    <p class="today-note" id="today-note"></p>
+    <p class="tagline">매일 쓰는 살림 이야기 · 이야기 속에서 고른 특가</p>
+    <a class="story" id="story" href="posts/condensation.html">
+      <span class="story-label">오늘의 이야기</span>
+      <span class="story-line" id="story-line">아침에 창틀에 고인 물을 닦아내는데도 다음 날 또 물방울이 맺혀 있다면, 닦는 방법이 문제가 아니라 다시 생기는 조건이 남아 있는 거예요.</span>
+      <span class="story-more">이어 읽기 →</span>
+    </a>
     <nav class="links" aria-label="채널 링크">
       <a href="posts/index.html">읽을거리</a>
+      <a href="#deals">오늘의 특가</a>
       <a href="https://lifehohilee.tistory.com" target="_blank" rel="noopener">생활꿈팁 블로그</a>
       <a href="https://www.youtube.com/@saliminfonote" target="_blank" rel="noopener">유튜브 냥박사</a>
     </nav>
@@ -37,54 +42,6 @@
 </header>
 
 <main>
-  <section class="toolbar" aria-label="상품 찾기">
-    <div class="toolbar-inner">
-      <label class="search">
-        <svg viewBox="0 0 24 24" aria-hidden="true" class="search-icon"><circle cx="10.5" cy="10.5" r="6.5"></circle><line x1="15.5" y1="15.5" x2="21" y2="21"></line></svg>
-        <span class="sr-only">상품 검색</span>
-        <input id="search" type="search" inputmode="search" autocomplete="off" placeholder="상품 이름으로 찾기 (예: 샴푸)">
-      </label>
-
-      <div class="chips" id="chips" role="group" aria-label="카테고리">
-        <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">전체</button>
-        <button type="button" class="chip" data-filter="under10000" aria-pressed="false">1만원 이하</button>
-        <button type="button" class="chip" data-filter="생필품" aria-pressed="false">생필품</button>
-        <button type="button" class="chip" data-filter="생활가전" aria-pressed="false">생활가전</button>
-        <button type="button" class="chip" data-filter="식품" aria-pressed="false">식품</button>
-      </div>
-
-      <div class="sortline">
-        <span id="count" class="count">목록을 불러오는 중…</span>
-        <label class="sort">
-          <span class="sr-only">정렬 방식</span>
-          <select id="sort">
-            <option value="price-asc">가격 낮은 순</option>
-            <option value="price-desc">가격 높은 순</option>
-            <option value="new">새로 넣은 순</option>
-          </select>
-        </label>
-      </div>
-    </div>
-  </section>
-
-  <section id="list" class="grid" aria-live="polite" aria-busy="true"></section>
-
-  <div id="empty" class="empty" hidden>
-    <p class="empty-title">조건에 맞는 상품이 없어요</p>
-    <p class="empty-sub">다른 단어로 찾아보거나 필터를 풀어 보세요.</p>
-    <button type="button" id="reset" class="reset">전체 보기</button>
-  </div>
-
-  <div id="error" class="empty" hidden>
-    <p class="empty-title">목록을 불러오지 못했어요</p>
-    <p class="empty-sub">잠시 뒤 새로고침해 주세요.</p>
-    <button type="button" id="retry" class="reset">다시 불러오기</button>
-  </div>
-
-  <noscript>
-    <p class="empty">이 사이트는 상품 목록을 자바스크립트로 그립니다. 브라우저에서 자바스크립트를 켜 주세요.</p>
-  </noscript>
-
   <section class="reading" aria-labelledby="reading-title">
     <div class="reading-head">
       <h2 class="reading-title" id="reading-title">읽을거리</h2>
@@ -94,7 +51,7 @@
       <li class="reading-item">
         <a class="reading-card" href="posts/condensation.html">
           <span class="reading-tag">겨울 살림</span>
-          <p class="reading-name">겨울철 장문 결로 곰팡이, 생기 전에 막는 법</p>
+          <p class="reading-name">겨울철 창문 결로 곰팡이, 생기 전에 막는 법</p>
           <p class="reading-sum">닭고 → 말리고 → 환기하고 → 띄어 두기. 이 네 가지만 반복하면 됩니다.</p>
           <span class="reading-go">읽기 →</span>
         </a>
@@ -149,6 +106,59 @@
       </li>
     </ul>
   </section>
+
+  <div class="section-head" id="deals">
+    <h2 class="section-title">오늘의 특가</h2>
+    <span class="section-sub">이야기 속에서 고른 생활용품, 직접 확인한 가격만</span>
+  </div>
+
+  <section class="toolbar" aria-label="상품 찾기">
+    <div class="toolbar-inner">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="search-icon"><circle cx="10.5" cy="10.5" r="6.5"></circle><line x1="15.5" y1="15.5" x2="21" y2="21"></line></svg>
+        <span class="sr-only">상품 검색</span>
+        <input id="search" type="search" inputmode="search" autocomplete="off" placeholder="상품 이름으로 찾기 (예: 샴푸)">
+      </label>
+
+      <div class="chips" id="chips" role="group" aria-label="카테고리">
+        <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">전체</button>
+        <button type="button" class="chip" data-filter="under10000" aria-pressed="false">1만원 이하</button>
+        <button type="button" class="chip" data-filter="생필품" aria-pressed="false">생필품</button>
+        <button type="button" class="chip" data-filter="생활가전" aria-pressed="false">생활가전</button>
+        <button type="button" class="chip" data-filter="식품" aria-pressed="false">식품</button>
+      </div>
+
+      <div class="sortline">
+        <span id="count" class="count">목록을 불러오는 중…</span>
+        <label class="sort">
+          <span class="sr-only">정렬 방식</span>
+          <select id="sort">
+            <option value="price-asc">가격 낮은 순</option>
+            <option value="price-desc">가격 높은 순</option>
+            <option value="new">새로 넣은 순</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <section id="list" class="grid" aria-live="polite" aria-busy="true"></section>
+
+  <div id="empty" class="empty" hidden>
+    <p class="empty-title">조건에 맞는 상품이 없어요</p>
+    <p class="empty-sub">다른 단어로 찾아보거나 필터를 풀어 보세요.</p>
+    <button type="button" id="reset" class="reset">전체 보기</button>
+  </div>
+
+  <div id="error" class="empty" hidden>
+    <p class="empty-title">목록을 불러오지 못했어요</p>
+    <p class="empty-sub">잠시 뒤 새로고침해 주세요.</p>
+    <button type="button" id="retry" class="reset">다시 불러오기</button>
+  </div>
+
+  <noscript>
+    <p class="empty">이 사이트는 상품 목록을 자바스크립트로 그립니다. 브라우저에서 자바스크립트를 켜 주세요.</p>
+  </noscript>
 </main>
 
 <footer>
