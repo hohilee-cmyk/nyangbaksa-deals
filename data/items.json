@@ -4,6 +4,30 @@
  "note": "가격은 confirmedDate에 직접 확인한 값입니다. items.json만 고치면 사이트 목록이 바로 바뀝니다.",
  "items": [
   {
+   "id": "lumilab-th017-hygrometer",
+   "name": "루미랩 TH017 미니 디지털 실내 가정용 온습도계",
+   "price": 5600,
+   "origPrice": 6300,
+   "url": "https://link.coupang.com/a/jyEO0Gr3DM",
+   "image": "assets/img/hygrometer.jpg",
+   "category": "생활가전",
+   "confirmedDate": "2026-12-18",
+   "added": "2026-12-18",
+   "note": "로우차트·굿Buy 역대 최저가 · 3주 평균 6,233원 대비 10% 낮음 · 판매자로켓"
+  },
+  {
+   "id": "comet-fridge-tray-5p",
+   "name": "코멧 홈 손잡이 냉장고 트레이 정리함 5p",
+   "price": 11200,
+   "origPrice": 19500,
+   "url": "https://link.coupang.com/a/jyEQC6uWjs",
+   "image": "assets/img/fridge-tray.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-18",
+   "added": "2026-12-18",
+   "note": "타이밍·다나와·굿Buy 역대 최저가 · 평균 13,650원 대비 18% 낮음 · 로켓배송"
+  },
+  {
    "id": "soonsoo-rtg-omega3-60caps",
    "name": "[2개월분] rTG알티지오메가3 1박스 60캡슐 1018mg 비타민D3 식물성캡슐 순수식품",
    "price": 11500,
