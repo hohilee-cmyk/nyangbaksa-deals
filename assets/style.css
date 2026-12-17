@@ -153,6 +153,8 @@ h1 {
   color: var(--muted);
 }
 
+.today-note { display: none; }
+
 .today {
   display: inline-flex;
   align-items: center;
@@ -510,3 +512,23 @@ footer {
   color: var(--muted);
   opacity: .8;
 }
+
+/* ── 홈 2단: 특가가 먼저, 읽을거리는 옆에 ── */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: start;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+@media (min-width: 1000px) {
+  .layout { grid-template-columns: minmax(0, 1fr) 330px; gap: 36px; }
+  .col-side { position: sticky; top: 16px; }
+}
+.col-main { min-width: 0; }
+.col-side .reading-list { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.col-side .reading-card { padding: 14px 16px; }
+.col-side .reading-name { font-size: 16px; line-height: 1.45; }
+.col-side .reading-sum { font-size: 13px; }

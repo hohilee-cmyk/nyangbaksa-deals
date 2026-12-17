@@ -1,0 +1,31 @@
+{
+  "_note": "2026-12-17 저녁 핫딜 발굴 결과 — data/items.json 의 items 배열에 그대로 넣을 수 있는 형식입니다. 커밋·배포하지 않았습니다. 가격 오름차순 자리: lumilab-th017-hygrometer → 맨 위(최저가), comet-fridge-tray-5p → 앙블랑 8,900원과 나가사끼 12,900원 사이.",
+  "_checkedAt": "2026-12-17 23:55 KST",
+  "_priceBasis": "굿Buy(goodbuy.im) 쿠팡 가격 이력 — 루미랩 40일 39회 관측, 코멧 51일 42회 관측",
+  "items": [
+    {
+      "id": "lumilab-th017-hygrometer",
+      "name": "루미랩 TH017 미니 디지털 실내 가정용 온습도계",
+      "price": 5600,
+      "origPrice": 25000,
+      "url": "https://link.coupang.com/a/jyEO0Gr3DM",
+      "image": "assets/img/hygrometer.jpg",
+      "category": "생활용품",
+      "confirmedDate": "2026-12-17",
+      "added": "2026-12-17",
+      "note": "관측 이래 최저가 · 40일 평균 6,500원 대비 14% 낮음 · 30일 전보다 42.9% 내림 · 정가 25,000원(판매자 표기) · 판매자로켓"
+    },
+    {
+      "id": "comet-fridge-tray-5p",
+      "name": "코멧 홈 손잡이 냉장고 트레이 정리함 5p",
+      "price": 11200,
+      "origPrice": 19500,
+      "url": "https://link.coupang.com/a/jyEQC6uWjs",
+      "image": "assets/img/fridge-tray.jpg",
+      "category": "주방",
+      "confirmedDate": "2026-12-17",
+      "added": "2026-12-17",
+      "note": "관측 이래 최저가 · 51일 평균 11,986원 대비 7% 낮음 · 30일 전보다 20.1% 내림 · 정가 19,500원(판매자 표기) · 로켓배송"
+    }
+  ]
+}
