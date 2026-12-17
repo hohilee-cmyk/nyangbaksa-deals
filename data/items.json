@@ -1,0 +1,67 @@
+{
+  "site": "냥박사 오늘의 특가",
+  "updated": "2026-12-17",
+  "note": "가격은 confirmedDate에 직접 확인한 값입니다. items.json만 고치면 사이트 목록이 바로 바뀝니다.",
+  "items": [
+    {
+      "id": "moongpungji-sash-3m",
+      "name": "Perfectforyou 올라운드 창문 샷시 틈막이 문풍지 3m, 1개",
+      "price": 7900,
+      "origPrice": null,
+      "url": "https://link.coupang.com/a/jvz7kQrZeK",
+      "image": "assets/img/draft-strip.jpg",
+      "category": "생필품",
+      "confirmedDate": "2026-12-16",
+      "added": "2026-12-17",
+      "note": "창문 샷시 틈 3m, 겨울 바람 막이"
+    },
+    {
+      "id": "bubble-scrubber-28x2",
+      "name": "스카치브라이트 3M 버블버블 일회용 롤 수세미 28개입, 2개",
+      "price": 7990,
+      "origPrice": 19800,
+      "url": "https://link.coupang.com/a/jvz89MQOAK",
+      "image": "assets/img/scrubber.jpg",
+      "category": "생필품",
+      "confirmedDate": "2026-12-16",
+      "added": "2026-12-17",
+      "note": "28개입 2개 묶음, 쓰고 버리는 롤형 수세미"
+    },
+    {
+      "id": "headshoulders-cool-1.2l",
+      "name": "헤드앤숄더 두피 토탈 솔루션 샴푸 쿨 멘톨, 1.2L",
+      "price": 10900,
+      "origPrice": 15900,
+      "url": "https://link.coupang.com/a/jvz3Og2eqG",
+      "image": "assets/img/shampoo.jpg",
+      "category": "생필품",
+      "confirmedDate": "2026-12-16",
+      "added": "2026-12-17",
+      "note": "1.2L 대용량 쿨 멘톨, 지성 두피용"
+    },
+    {
+      "id": "coke-original-190ml-30",
+      "name": "코카콜라 오리지널 190ml, 30개",
+      "price": 13480,
+      "origPrice": 21900,
+      "url": "https://link.coupang.com/a/jwundpE8aW",
+      "image": "assets/img/coke.jpg",
+      "category": "식품",
+      "confirmedDate": "2026-12-16",
+      "added": "2026-12-17",
+      "note": "190ml 30캔, 와우할인가 기준"
+    },
+    {
+      "id": "homeplanet-humidifier-4l",
+      "name": "홈플래닛 초음파 가습기 4L, RD210/화이트",
+      "price": 23690,
+      "origPrice": 49500,
+      "url": "https://link.coupang.com/a/jvz8pl6vaS",
+      "image": "assets/img/humidifier.jpg",
+      "category": "생활가전",
+      "confirmedDate": "2026-12-16",
+      "added": "2026-12-17",
+      "note": "4L 초음파, 건조한 방에"
+    }
+  ]
+}

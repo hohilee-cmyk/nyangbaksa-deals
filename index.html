@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>냥박사 오늘의 특가 · 매일 바뀌는 생활용품 최저가</title>
+<meta name="description" content="매일 갱신되는 생활용품·식품 최저가 목록. 1만원대 이하 위주로, 직접 확인한 가격만 올립니다. 가격은 확인한 날짜를 함께 표시합니다.">
+<meta name="theme-color" content="#ff6b2c">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="냥박사 오늘의 특가 · 매일 바뀌는 생활용품 최저가">
+<meta property="og:description" content="매일 바뀌는 생활용품 최저가. 직접 확인한 가격만, 확인 날짜와 함께.">
+<meta property="og:site_name" content="냥박사 오늘의 특가">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <img class="brand" src="assets/img/brand-strip.png" width="518" height="340" alt="냥박사와 심토리·마루·보리">
+    <h1>냥박사 오늘의 특가</h1>
+    <p class="tagline">매일 바뀌는 생활용품 최저가 · 직접 확인한 가격만</p>
+    <p class="today">
+      <span id="today-date">오늘</span>
+      <span class="sep">·</span>
+      <strong id="today-new">오늘 새로 넣은 0개</strong>
+    </p>
+    <nav class="links" aria-label="채널 링크">
+      <a href="https://lifehohilee.tistory.com" target="_blank" rel="noopener">생활꿈팁 블로그</a>
+      <a href="https://www.youtube.com/@saliminfonote" target="_blank" rel="noopener">유튜브 냥박사</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="toolbar" aria-label="상품 찾기">
+    <div class="toolbar-inner">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="search-icon"><circle cx="10.5" cy="10.5" r="6.5"></circle><line x1="15.5" y1="15.5" x2="21" y2="21"></line></svg>
+        <span class="sr-only">상품 검색</span>
+        <input id="search" type="search" inputmode="search" autocomplete="off" placeholder="상품 이름으로 찾기 (예: 샴푸)">
+      </label>
+
+      <div class="chips" id="chips" role="group" aria-label="카테고리">
+        <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">전체</button>
+        <button type="button" class="chip" data-filter="under10000" aria-pressed="false">1만원 이하</button>
+        <button type="button" class="chip" data-filter="생필품" aria-pressed="false">생필품</button>
+        <button type="button" class="chip" data-filter="생활가전" aria-pressed="false">생활가전</button>
+        <button type="button" class="chip" data-filter="식품" aria-pressed="false">식품</button>
+      </div>
+
+      <div class="sortline">
+        <span id="count" class="count">목록을 불러오는 중…</span>
+        <label class="sort">
+          <span class="sr-only">정렬 방식</span>
+          <select id="sort">
+            <option value="price-asc">가격 낮은 순</option>
+            <option value="price-desc">가격 높은 순</option>
+            <option value="new">새로 넣은 순</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <section id="list" class="grid" aria-live="polite" aria-busy="true"></section>
+
+  <div id="empty" class="empty" hidden>
+    <p class="empty-title">조건에 맞는 상품이 없어요</p>
+    <p class="empty-sub">다른 단어로 찾아보거나 필터를 풀어 보세요.</p>
+    <button type="button" id="reset" class="reset">전체 보기</button>
+  </div>
+
+  <div id="error" class="empty" hidden>
+    <p class="empty-title">목록을 불러오지 못했어요</p>
+    <p class="empty-sub">잠시 뒤 새로고침해 주세요.</p>
+    <button type="button" id="retry" class="reset">다시 불러오기</button>
+  </div>
+
+  <noscript>
+    <p class="empty">이 사이트는 상품 목록을 자바스크립트로 그립니다. 브라우저에서 자바스크립트를 켜 주세요.</p>
+  </noscript>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <p class="disclosure">이 사이트는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
+    <p class="disclosure">가격은 확인한 날짜 기준이며 실제 판매가와 다를 수 있습니다. 구매 전 쿠팡 상품 페이지에서 최종 가격을 확인하세요.</p>
+    <p class="foot-brand">냥박사의 살림정보 노트 · 생활꿈팁 저장소</p>
+  </div>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
