@@ -4,6 +4,18 @@
   "note": "가격은 confirmedDate에 직접 확인한 값입니다. items.json만 고치면 사이트 목록이 바로 바뀝니다.",
   "items": [
     {
+      "id": "angbang-safe-baby-wipes-12",
+      "name": "앙블랑 세이프 인디핑크 유아물티슈 휴대캡형, 63g, 20매, 12개",
+      "price": 8900,
+      "origPrice": 15600,
+      "url": "https://link.coupang.com/a/jyzghn1B7c",
+      "image": "assets/img/angbang-wipes.jpg",
+      "category": "생필품",
+      "confirmedDate": "2026-12-17",
+      "added": "2026-12-17",
+      "note": "정가 15,600원 대비 43% · 팩당 742원 · 뽐뿌 조회 11,229·추천 3(12/16) · 네이버 쿠폰가 6,900원은 쿠팡 링크로 재현되지 않음"
+    },
+    {
       "id": "schick-hydro5-handle-13-blades",
       "name": "쉬크 하이드로5 오리지널 면도기 핸들 + 날 13p + 커버, 1세트, 13개입",
       "price": 19900,
