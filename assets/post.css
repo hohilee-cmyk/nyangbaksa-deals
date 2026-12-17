@@ -1,0 +1,334 @@
+/* 냥박사 오늘의 특가 — 읽을거리 (글 페이지 · 글 목록 · 메인 읽을거리 섹션)
+   style.css 다음에 불러옵니다. 색·글꼴 변수는 style.css의 :root 값을 그대로 씁니다. */
+
+/* ── 메인 페이지의 '읽을거리' 섹션 ───────── */
+
+.reading {
+  max-width: 960px;
+  margin: 6px auto 0;
+  padding: 20px 14px 2px;
+}
+
+.reading-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 0 10px;
+}
+
+.reading-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -.4px;
+  color: var(--ink);
+}
+
+.reading-more {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--brand-dark);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.reading-more:hover { text-decoration: underline; }
+
+.reading-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+@media (min-width: 560px) {
+  .reading-list { grid-template-columns: 1fr 1fr; gap: 14px; }
+}
+
+.reading-item { display: flex; }
+
+.reading-card {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+  padding: 14px 15px 13px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+.reading-card:hover { border-color: var(--brand); }
+
+.reading-tag {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--brand-dark);
+}
+
+.reading-name {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.42;
+  letter-spacing: -.2px;
+}
+
+.reading-sum {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.reading-go {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--brand-dark);
+}
+
+/* ── 글 페이지: 위쪽 돌아가기 줄 ─────────── */
+
+.post-head {
+  background: var(--bg-soft);
+  border-bottom: 1px solid var(--line);
+}
+
+.post-head-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 12px 18px;
+}
+
+.back-link {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+
+.back-link:hover { color: var(--brand-dark); }
+
+/* ── 글 본문 ─────────────────────────────── */
+
+.post {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 22px 18px 4px;
+  word-break: keep-all;
+}
+
+.post .kicker {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand-dark);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: -.1px;
+}
+
+.post h1 {
+  margin: 0 0 8px;
+  font-size: clamp(21px, 6.2vw, 27px);
+  line-height: 1.35;
+  letter-spacing: -.7px;
+  text-align: left;
+}
+
+.post-meta {
+  margin: 0 0 16px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.post-lead {
+  margin: 0 0 18px;
+  padding: 14px 15px;
+  background: var(--bg-soft);
+  border-radius: 14px;
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+
+.post h2 {
+  margin: 26px 0 8px;
+  font-size: 17.5px;
+  font-weight: 800;
+  letter-spacing: -.4px;
+  color: var(--ink);
+}
+
+.post p {
+  margin: 0 0 12px;
+  font-size: 15px;
+  line-height: 1.78;
+  color: var(--ink-soft);
+}
+
+.post ul,
+.post ol {
+  margin: 0 0 14px;
+  padding-left: 20px;
+}
+
+.post li {
+  margin: 0 0 7px;
+  font-size: 15px;
+  line-height: 1.72;
+  color: var(--ink-soft);
+}
+
+.post strong { color: var(--ink); font-weight: 700; }
+
+.tip {
+  margin: 18px 0;
+  padding: 13px 15px;
+  background: var(--card);
+  border-left: 3px solid var(--brand);
+  border-radius: 0 14px 14px 0;
+  box-shadow: var(--shadow);
+  font-size: 14px;
+  line-height: 1.72;
+  color: var(--ink-soft);
+}
+
+.tip b { color: var(--brand-dark); }
+
+/* ── 제휴 링크 상자 ──────────────────────── */
+
+.aff {
+  margin: 20px 0 8px;
+  padding: 14px 15px;
+  border: 1px dashed var(--line);
+  border-radius: 14px;
+  background: var(--bg-soft);
+}
+
+.aff-note {
+  margin: 0 0 9px;
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.aff-link {
+  display: inline-block;
+  padding: 11px 15px;
+  border-radius: 12px;
+  background: var(--brand);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  line-height: 1.4;
+}
+
+.aff-link:hover { background: var(--brand-dark); }
+
+.aff-price {
+  margin: 9px 0 0;
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+/* ── 글 아래 돌아가기 ─────────────────────── */
+
+.post-nav {
+  max-width: 720px;
+  margin: 26px auto 0;
+  padding: 0 18px 30px;
+}
+
+.post-nav a {
+  display: block;
+  padding: 13px 12px;
+  border-radius: 13px;
+  background: var(--brand-soft);
+  color: var(--brand-dark);
+  font-size: 14.5px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.post-nav a:hover { background: var(--brand); color: #fff; }
+
+/* ── 글 목록 페이지 ───────────────────────── */
+
+.plist {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 22px 18px 8px;
+  word-break: keep-all;
+}
+
+.plist h1 {
+  margin: 0 0 6px;
+  font-size: clamp(21px, 6.2vw, 27px);
+  letter-spacing: -.7px;
+  text-align: left;
+}
+
+.plist-lead {
+  margin: 0 0 18px;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.plist ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.plist li { margin: 0 0 11px; }
+
+.plist a {
+  display: block;
+  padding: 15px 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.plist a:hover { border-color: var(--brand); }
+
+.p-date {
+  display: block;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.p-title {
+  display: block;
+  margin: 4px 0 5px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.42;
+  letter-spacing: -.3px;
+}
+
+.p-sum {
+  display: block;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--muted);
+}
