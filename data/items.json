@@ -1,91 +1,103 @@
 {
-  "site": "냥박사 오늘의 특가",
-  "updated": "2026-12-17",
-  "note": "가격은 confirmedDate에 직접 확인한 값입니다. items.json만 고치면 사이트 목록이 바로 바뀝니다.",
-  "items": [
-    {
-      "id": "angbang-safe-baby-wipes-12",
-      "name": "앙블랑 세이프 인디핑크 유아물티슈 휴대캡형, 63g, 20매, 12개",
-      "price": 8900,
-      "origPrice": 15600,
-      "url": "https://link.coupang.com/a/jyzghn1B7c",
-      "image": "assets/img/angbang-wipes.jpg",
-      "category": "생필품",
-      "confirmedDate": "2026-12-17",
-      "added": "2026-12-17",
-      "note": "정가 15,600원 대비 43% · 팩당 742원 · 뽐뿌 조회 11,229·추천 3(12/16) · 네이버 쿠폰가 6,900원은 쿠팡 링크로 재현되지 않음"
-    },
-    {
-      "id": "schick-hydro5-handle-13-blades",
-      "name": "쉬크 하이드로5 오리지널 면도기 핸들 + 날 13p + 커버, 1세트, 13개입",
-      "price": 19900,
-      "origPrice": 26900,
-      "url": "https://link.coupang.com/a/jysvwurYyW",
-      "image": "assets/img/razor.jpg",
-      "category": "생필품",
-      "confirmedDate": "2026-12-17",
-      "added": "2026-12-17",
-      "note": "정가 26,900원 대비 26% · 쿠팡 와우회원가(일반회원 26,900원) · 오늘 골드박스"
-    },
-    {
-      "id": "lotte-myungga-chaltteokpie-350g-4",
-      "name": "롯데웰푸드 명가 찰떡파이, 350g, 4개",
-      "price": 15330,
-      "origPrice": 24000,
-      "url": "https://link.coupang.com/a/jysxsgwsFh",
-      "image": "assets/img/chaltteok-pie.jpg",
-      "category": "식품",
-      "confirmedDate": "2026-12-17",
-      "added": "2026-12-17",
-      "note": "정가 24,000원 대비 36% · 역대 최저가 · 핫딜 게시판 화제"
-    },
-    {
-      "id": "samyang-nagasaki-jjamppong-20",
-      "name": "삼양 나가사끼 짬뽕, 115g, 20개",
-      "price": 12900,
-      "origPrice": null,
-      "url": "https://link.coupang.com/a/jysEAcgokS",
-      "image": "assets/img/nagasaki-ramen.jpg",
-      "category": "식품",
-      "confirmedDate": "2026-12-17",
-      "added": "2026-12-17",
-      "note": "봉당 645원 · 관측 이래 최저가 · 뽐뿌 인기글에도 오른 딜"
-    },
-    {
-      "id": "apple-cookie-75g-20",
-      "name": "재미스 잼있는 사과쿠키, 75g, 20개",
-      "price": 7220,
-      "origPrice": 9900,
-      "url": "https://link.coupang.com/a/jysA9MB6BM",
-      "image": "assets/img/apple-cookie.jpg",
-      "category": "식품",
-      "confirmedDate": "2026-12-17",
-      "added": "2026-12-17",
-      "note": "정가 9,900원 대비 27% · 3주 평균보다 22% 낮음"
-    },
-    {
-      "id": "post-cocoball-1kg",
-      "name": "포스트 오곡 코코볼 시리얼, 1kg, 1개",
-      "price": 6640,
-      "origPrice": null,
-      "url": "https://link.coupang.com/a/jysCDF6FqK",
-      "image": "assets/img/cocoa-cereal.jpg",
-      "category": "식품",
-      "confirmedDate": "2026-12-17",
-      "added": "2026-12-17",
-      "note": "100g당 664원 · 관측 이래 최저가"
-    },
-    {
-      "id": "ggotgaerang-original-70g-6",
-      "name": "꽃게랑 오리지널맛, 70g, 6개",
-      "price": 5640,
-      "origPrice": 8400,
-      "url": "https://link.coupang.com/a/jyszqu5JBY",
-      "image": "assets/img/crab-snack.jpg",
-      "category": "식품",
-      "confirmedDate": "2026-12-17",
-      "added": "2026-12-17",
-      "note": "정가 8,400원 대비 32% · 봉당 940원 · 하루에 두 번 올라온 딜"
-    }
-  ]
+ "site": "냥박사 오늘의 특가",
+ "updated": "2026-12-18",
+ "note": "가격은 confirmedDate에 직접 확인한 값입니다. items.json만 고치면 사이트 목록이 바로 바뀝니다.",
+ "items": [
+  {
+   "id": "soonsoo-rtg-omega3-60caps",
+   "name": "[2개월분] rTG알티지오메가3 1박스 60캡슐 1018mg 비타민D3 식물성캡슐 순수식품",
+   "price": 11500,
+   "origPrice": 20000,
+   "url": "https://naver.me/FYrZFvnt",
+   "image": "assets/img/omega3.jpg",
+   "category": "식품",
+   "confirmedDate": "2026-12-18",
+   "added": "2026-12-18",
+   "note": "정가 20,000원 대비 42% · 2개월분(1,018mg×60캡슐) · 판매처 SSF순수식품 · 네이버 쇼핑 커넥트 제휴"
+  },
+  {
+   "id": "angbang-safe-baby-wipes-12",
+   "name": "앙블랑 세이프 인디핑크 유아물티슈 휴대캡형, 63g, 20매, 12개",
+   "price": 8900,
+   "origPrice": 15600,
+   "url": "https://link.coupang.com/a/jyzghn1B7c",
+   "image": "assets/img/angbang-wipes.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-17",
+   "added": "2026-12-17",
+   "note": "정가 15,600원 대비 43% · 팩당 742원 · 뽐뿌 조회 11,229·추천 3(12/16) · 네이버 쿠폰가 6,900원은 쿠팡 링크로 재현되지 않음"
+  },
+  {
+   "id": "schick-hydro5-handle-13-blades",
+   "name": "쉬크 하이드로5 오리지널 면도기 핸들 + 날 13p + 커버, 1세트, 13개입",
+   "price": 19900,
+   "origPrice": 26900,
+   "url": "https://link.coupang.com/a/jysvwurYyW",
+   "image": "assets/img/razor.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-17",
+   "added": "2026-12-17",
+   "note": "정가 26,900원 대비 26% · 쿠팡 와우회원가(일반회원 26,900원) · 오늘 골드박스"
+  },
+  {
+   "id": "lotte-myungga-chaltteokpie-350g-4",
+   "name": "롯데웰푸드 명가 찰떡파이, 350g, 4개",
+   "price": 15330,
+   "origPrice": 24000,
+   "url": "https://link.coupang.com/a/jysxsgwsFh",
+   "image": "assets/img/chaltteok-pie.jpg",
+   "category": "식품",
+   "confirmedDate": "2026-12-17",
+   "added": "2026-12-17",
+   "note": "정가 24,000원 대비 36% · 역대 최저가 · 핫딜 게시판 화제"
+  },
+  {
+   "id": "samyang-nagasaki-jjamppong-20",
+   "name": "삼양 나가사끼 짬뽕, 115g, 20개",
+   "price": 12900,
+   "origPrice": null,
+   "url": "https://link.coupang.com/a/jysEAcgokS",
+   "image": "assets/img/nagasaki-ramen.jpg",
+   "category": "식품",
+   "confirmedDate": "2026-12-17",
+   "added": "2026-12-17",
+   "note": "봉당 645원 · 관측 이래 최저가 · 뽐뿌 인기글에도 오른 딜"
+  },
+  {
+   "id": "apple-cookie-75g-20",
+   "name": "재미스 잼있는 사과쿠키, 75g, 20개",
+   "price": 7220,
+   "origPrice": 9900,
+   "url": "https://link.coupang.com/a/jysA9MB6BM",
+   "image": "assets/img/apple-cookie.jpg",
+   "category": "식품",
+   "confirmedDate": "2026-12-17",
+   "added": "2026-12-17",
+   "note": "정가 9,900원 대비 27% · 3주 평균보다 22% 낮음"
+  },
+  {
+   "id": "post-cocoball-1kg",
+   "name": "포스트 오곡 코코볼 시리얼, 1kg, 1개",
+   "price": 6640,
+   "origPrice": null,
+   "url": "https://link.coupang.com/a/jysCDF6FqK",
+   "image": "assets/img/cocoa-cereal.jpg",
+   "category": "식품",
+   "confirmedDate": "2026-12-17",
+   "added": "2026-12-17",
+   "note": "100g당 664원 · 관측 이래 최저가"
+  },
+  {
+   "id": "ggotgaerang-original-70g-6",
+   "name": "꽃게랑 오리지널맛, 70g, 6개",
+   "price": 5640,
+   "origPrice": 8400,
+   "url": "https://link.coupang.com/a/jyszqu5JBY",
+   "image": "assets/img/crab-snack.jpg",
+   "category": "식품",
+   "confirmedDate": "2026-12-17",
+   "added": "2026-12-17",
+   "note": "정가 8,400원 대비 32% · 봉당 940원 · 하루에 두 번 올라온 딜"
+  }
+ ]
 }
