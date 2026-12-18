@@ -106,6 +106,7 @@ def share_page(item: dict) -> str:
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="noindex,follow">
+<script src="../assets/analytics.js" data-page="item" data-set="{item_id}"></script>
 <link rel="canonical" href="{esc(page_url)}">
 <meta http-equiv="refresh" content="0;url={esc(target)}">
 <meta property="og:type" content="website">

@@ -169,6 +169,14 @@
 
 <footer>
   <div class="foot-inner">
+    <!-- 방문·클릭 통계: Supabase 연결 시 assets/analytics.js 가 채운다. 미리보기 ?stats=demo -->
+    <section class="visit-stats" id="visit-stats" hidden aria-label="방문·클릭 통계">
+      <p class="vs-kicker">사이트 이용 현황</p>
+      <p class="vs-visitors" id="vs-visitors"></p>
+      <p class="vs-sub">카드별 클릭 수</p>
+      <ol class="vs-cards" id="vs-cards"></ol>
+      <p class="vs-src" id="vs-src"></p>
+    </section>
     <p class="disclosure">이 사이트는 쿠팡 파트너스 및 네이버 쇼핑 커넥트(브랜드커넥트) 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다. 쿠팡 상품은 쿠팡 파트너스 링크, 네이버 스마트스토어 상품은 네이버 쇼핑 커넥트 제휴 링크입니다. 제휴 링크로 구매해도 구매 가격은 달라지지 않습니다.</p>
     <p class="disclosure">가격은 확인한 날짜 기준이며 실제 판매가와 다를 수 있습니다. 구매 전 각 판매처 상품 페이지에서 최종 가격을 확인하세요.</p>
     <p class="foot-links"><a href="privacy.html">개인정보처리방침</a></p>
@@ -176,6 +184,8 @@
   </div>
 </footer>
 
+<script src="assets/analytics-config.js"></script>
+<script src="assets/analytics.js" data-page="home"></script>
 <script src="assets/share.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script src="assets/member.js" defer></script>

@@ -600,3 +600,22 @@ footer {
   pointer-events:none;white-space:nowrap;
 }
 .share-toast[hidden]{display:none}
+
+/* ── 푸터 방문·클릭 통계 (Supabase 연결 시 analytics.js 가 채운다) ── */
+.visit-stats {
+  margin: 0 0 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+.vs-kicker { margin: 0 0 2px; font-size: 11px; font-weight: 800; letter-spacing: .08em; color: var(--brand-dark); }
+.vs-visitors { margin: 0 0 8px; font-size: 14px; color: var(--ink); }
+.vs-visitors b { font-weight: 800; }
+.vs-sub { margin: 0 0 4px; font-size: 11.5px; font-weight: 800; color: var(--muted); }
+.vs-cards { margin: 0; padding-left: 18px; font-size: 12.5px; color: var(--ink-soft); line-height: 1.7; }
+.vs-cards li { margin: 0; }
+.vs-name { display: inline; }
+.vs-count { margin-left: 6px; font-weight: 800; color: var(--brand-dark); white-space: nowrap; }
+.vs-empty { list-style: none; margin-left: -18px; color: var(--muted); }
+.vs-src { margin: 8px 0 0; font-size: 11px; color: var(--muted); }
