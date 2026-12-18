@@ -1,8 +1,32 @@
 {
  "site": "냥박사 오늘의 특가",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "note": "가격은 confirmedDate에 직접 확인한 값입니다. items.json만 고치면 사이트 목록이 바로 바뀝니다.",
  "items": [
+  {
+   "id": "karino-yakisoba-320g-2",
+   "name": "카리노재팬 소스야끼소바 생면 2인분 320g, 2개",
+   "price": 3670,
+   "origPrice": 4890,
+   "url": "https://link.coupang.com/a/jAQV71pwRg",
+   "image": "assets/img/yakisoba.jpg",
+   "category": "식품",
+   "confirmedDate": "2026-12-19",
+   "added": "2026-12-19",
+   "note": "로우차트·타이밍 역대최저 · 3주 평균 6,763원 대비 45% 낮음 · 로켓배송 · 100g당 573원"
+  },
+  {
+   "id": "lotte-margarette-original-352g",
+   "name": "마가렛트 롯데제과 오리지널, 352g, 1개",
+   "price": 3450,
+   "origPrice": null,
+   "url": "https://link.coupang.com/a/jAQ7zorCxg",
+   "image": "assets/img/margarette.jpg",
+   "category": "식품",
+   "confirmedDate": "2026-12-18",
+   "added": "2026-12-19",
+   "note": "로우차트·핫딜지지·핫덕 3,450원 일치 · 역대최저 · 3주 평균 4,298원 대비 19% 낮음 · 쿠폰 적용가(쿠폰 전 4,360원) · 에펨 핫딜 포텐(추천 31·댓글 40, 12/18)"
+  },
   {
    "id": "lumilab-th017-hygrometer",
    "name": "루미랩 TH017 미니 디지털 실내 가정용 온습도계",
