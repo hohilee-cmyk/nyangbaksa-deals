@@ -15,6 +15,9 @@ assets/style.css      스타일(모바일 우선, 다크모드 지원)
 assets/app.js         items.json을 fetch해서 카드를 그리고 필터·정렬 처리
 assets/img/           상품 사진·브랜드 캐릭터(직접 보관, 외부 핫링크 없음)
 data/items.json       ★ 상품 목록 — 이 파일만 고치면 사이트가 바뀐다
+i/{상품ID}.html       상품별 정적 공유 페이지(카톡 미리보기용 og:* + ?item= 리다이렉트) — 자동 생성
+scripts/build-share-pages.py  items.json 으로 i/*.html 을 다시 만드는 스크립트
+posts/                읽을거리 글
 robots.txt            검색 로봇 허용
 .nojekyll             GitHub Pages의 Jekyll 처리 생략
 ```
@@ -101,7 +104,13 @@ python3 -m http.server 8080   # 저장소 루트에서
 
 ## 공유하기 버튼 (`assets/share.js`) — 2026-12-18 추가
 
-- **특가 상품 카드**: `최저가 보기` 옆에 공유 아이콘 + `공유하기` 버튼. 공유 주소는 상품마다 고유한 `https://hohilee-cmyk.github.io/nyangbaksa-deals/?item={id}` 이고, 이 주소로 열면 해당 상품 카드가 강조(`.card--target`)되며 화면 가운데로 스크롤됩니다.
+- **특가 상품 카드**: `최저가 보기` 옆에 공유 아이콘 + `공유하기` 버튼. 공유 주소는 상품마다 고유한
+  `https://hohilee-cmyk.github.io/nyangbaksa-deals/i/{id}.html` 이다. 이 정적 페이지에는 그 상품의 실제 사진
+  (`og:image` 절대 URL)·이름·가격(`og:title`/`og:description`)이 들어 있어 카카오톡 미리보기에 상품 사진이 뜨고,
+  사람이 열면 바로 `../?item={id}` 로 이동한다(해당 상품 카드가 강조(`.card--target`)되며 화면 가운데로 스크롤).
+- **상품을 추가·변경·삭제했을 때**: `data/items.json`(과 `assets/img/` 사진)을 고친 뒤
+  `python3 scripts/build-share-pages.py` 를 실행해 `i/*.html` 을 다시 만들고 함께 커밋한다.
+  새 상품의 `i/{id}.html` 이 없으면 그 상품의 공유 링크가 404가 된다.
 - **읽을거리 글 7편**(`posts/*.html`): 글 제목·날짜 줄 아래에 공유하기 버튼. 공유 주소는 각 글의 canonical 주소, 제목·본문은 `og:title`·`meta description` 에서 읽습니다.
 - **동작**: `navigator.share` 지원 시 폰 공유 시트(`{title, text, url}`), 미지원(PC)·실패·취소 시 모달에서 **링크 복사**(+`복사됨` 토스트) · **이메일로 보내기**(`mailto:`). `[data-share]` 버튼이면 어디든 자동 연결됩니다.
 - 검증(로컬 390·1440): 카드 10개·글 7편 모두 버튼/URL 일치, 가로 넘침 0, 콘솔 오류 0. 스크린샷 `shots/20261218-deals-share-*.png`, 결과 `work/share-btn-qa/report.json`.
