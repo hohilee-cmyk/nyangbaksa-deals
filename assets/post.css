@@ -345,3 +345,16 @@
   line-height: 1.6;
   color: var(--muted);
 }
+
+/* ── 글 머리 아래 공유하기 버튼 ───────────── */
+.post-share {
+  display: flex;
+  justify-content: flex-end;
+  margin: -6px 0 14px;
+}
+
+.post-share .share-btn {
+  min-height: 36px;
+  padding: 0 12px;
+  font-size: 12px;
+}

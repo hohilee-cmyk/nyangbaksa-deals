@@ -88,8 +88,17 @@
     return node;
   }
 
+  /* ── 공유하기 버튼: 상품마다 고유 주소 ?item=<id> ── */
+  var SHARE_BASE = 'https://hohilee-cmyk.github.io/nyangbaksa-deals/';
+  var SHARE_ICON =
+    '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" ' +
+    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' +
+    '<path d="M12 3v11"/><path d="M8.2 6.8 12 3l3.8 3.8"/>' +
+    '<path d="M7 10H5.5A1.5 1.5 0 0 0 4 11.5v7A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5v-7A1.5 1.5 0 0 0 18.5 10H17"/></svg>';
+
   function card(item, today) {
     var art = el('article', 'card');
+    if (item.id) art.id = 'item-' + item.id;
 
     var thumb = el('div', 'thumb');
     var img = document.createElement('img');
@@ -136,7 +145,23 @@
     cta.target = '_blank';
     cta.rel = 'noopener noreferrer sponsored';
     cta.textContent = '최저가 보기';
-    body.appendChild(cta);
+
+    var actions = el('div', 'card-actions');
+    actions.appendChild(cta);
+
+    var share = el('button', 'share-btn');
+    share.type = 'button';
+    share.setAttribute('data-share', '');
+    if (item.id) share.setAttribute('data-share-url', SHARE_BASE + '?item=' + encodeURIComponent(item.id));
+    share.setAttribute('data-share-title', (item.name || '오늘의 특가') + ' ' + won(item.price) + ' · 냥박사 오늘의 특가');
+    var priceLine = won(item.price) + (item.origPrice && item.origPrice > item.price ? ' (정가 ' + won(item.origPrice) + ')' : '');
+    share.setAttribute('data-share-text', item.note ? item.note + ' ' + priceLine : priceLine);
+    share.setAttribute('data-share-heading', item.name || '오늘의 특가');
+    share.setAttribute('aria-label', (item.name || '상품') + ' 공유하기');
+    share.innerHTML = SHARE_ICON + '<span>공유하기</span>';
+    actions.appendChild(share);
+
+    body.appendChild(actions);
 
     art.appendChild(body);
     return art;
@@ -177,6 +202,30 @@
   /* ── 데이터 ────────────────────────────── */
 
 
+  /* ── 공유받은 상품(?item=<id> 또는 #item-<id>)으로 스크롤 ── */
+
+  function sharedItemId() {
+    var m = String(location.search || '').match(/[?&]item=([^&]+)/);
+    if (m) {
+      try { return decodeURIComponent(m[1]); } catch (e) { return m[1]; }
+    }
+    var h = String(location.hash || '');
+    if (h.indexOf('#item-') === 0) return h.slice(6);
+    return '';
+  }
+
+  function focusSharedItem() {
+    var id = sharedItemId();
+    if (!id) return;
+    var node = document.getElementById('item-' + id);
+    if (!node) return;
+    node.classList.add('card--target');
+    setTimeout(function () {
+      try { node.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+      catch (e) { node.scrollIntoView(); }
+    }, 80);
+  }
+
   function load() {
     errorEl.hidden = true;
     countEl.textContent = '목록을 불러오는 중…';
@@ -194,6 +243,7 @@
         });
         state.updated = (data && data.updated) || '';
         render();
+        focusSharedItem();
       })
       .catch(function (err) {
         listEl.textContent = '';

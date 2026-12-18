@@ -98,3 +98,10 @@ python3 -m http.server 8080   # 저장소 루트에서
 ```
 
 `file://`로 열면 `fetch`가 막혀 목록이 안 나온다. 반드시 http로 열 것.
+
+## 공유하기 버튼 (`assets/share.js`) — 2026-12-18 추가
+
+- **특가 상품 카드**: `최저가 보기` 옆에 공유 아이콘 + `공유하기` 버튼. 공유 주소는 상품마다 고유한 `https://hohilee-cmyk.github.io/nyangbaksa-deals/?item={id}` 이고, 이 주소로 열면 해당 상품 카드가 강조(`.card--target`)되며 화면 가운데로 스크롤됩니다.
+- **읽을거리 글 7편**(`posts/*.html`): 글 제목·날짜 줄 아래에 공유하기 버튼. 공유 주소는 각 글의 canonical 주소, 제목·본문은 `og:title`·`meta description` 에서 읽습니다.
+- **동작**: `navigator.share` 지원 시 폰 공유 시트(`{title, text, url}`), 미지원(PC)·실패·취소 시 모달에서 **링크 복사**(+`복사됨` 토스트) · **이메일로 보내기**(`mailto:`). `[data-share]` 버튼이면 어디든 자동 연결됩니다.
+- 검증(로컬 390·1440): 카드 10개·글 7편 모두 버튼/URL 일치, 가로 넘침 0, 콘솔 오류 0. 스크린샷 `shots/20261218-deals-share-*.png`, 결과 `work/share-btn-qa/report.json`.
