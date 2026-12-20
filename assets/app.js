@@ -91,7 +91,7 @@
   /* ── 공유하기 버튼: 상품마다 고유 주소 i/<상품ID>.html ──
      카카오톡 스크래퍼는 JS를 실행하지 않으므로, 그 상품 사진·이름·가격을 og:* 메타에 박아 둔
      정적 페이지(scripts/build-share-pages.py 생성)를 공유한다. 사람이 열면 ../?item=<상품ID> 로 이동. */
-  var SHARE_BASE = 'https://nyangbaksa.kro.kr/';
+  var SHARE_BASE = 'http://nyangbaksa.kro.kr/';
   var SHARE_ICON =
     '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" ' +
     'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' +

@@ -26,7 +26,7 @@ DATA = ROOT / "data" / "items.json"
 I_DIR = ROOT / "i"
 OG_DIR = ROOT / "assets" / "img" / "og"
 
-BASE = "https://hohilee-cmyk.github.io/nyangbaksa-deals/"
+BASE = "http://nyangbaksa.kro.kr/"
 SITE_NAME = "냥박사 오늘의 특가"
 OG_WIDTH = 800
 OG_QUALITY = 86
