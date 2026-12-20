@@ -1,48 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://hohilee-cmyk.github.io/nyangbaksa-deals/</loc>
+    <loc>https://nyangbaksa.kro.kr/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://hohilee-cmyk.github.io/nyangbaksa-deals/posts/</loc>
+    <loc>https://nyangbaksa.kro.kr/posts/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://hohilee-cmyk.github.io/nyangbaksa-deals/posts/winter-gap.html</loc>
+    <loc>https://nyangbaksa.kro.kr/posts/winter-gap.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hohilee-cmyk.github.io/nyangbaksa-deals/posts/sponge.html</loc>
+    <loc>https://nyangbaksa.kro.kr/posts/sponge.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hohilee-cmyk.github.io/nyangbaksa-deals/posts/real-deal-check.html</loc>
+    <loc>https://nyangbaksa.kro.kr/posts/real-deal-check.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hohilee-cmyk.github.io/nyangbaksa-deals/posts/won10k-winter.html</loc>
+    <loc>https://nyangbaksa.kro.kr/posts/won10k-winter.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hohilee-cmyk.github.io/nyangbaksa-deals/privacy.html</loc>
+    <loc>https://nyangbaksa.kro.kr/privacy.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
-  <url><loc>https://hohilee-cmyk.github.io/nyangbaksa-deals/posts/condensation.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://hohilee-cmyk.github.io/nyangbaksa-deals/posts/winter-laundry.html</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://hohilee-cmyk.github.io/nyangbaksa-deals/posts/boiler-cost.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://nyangbaksa.kro.kr/posts/condensation.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://nyangbaksa.kro.kr/posts/winter-laundry.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://nyangbaksa.kro.kr/posts/boiler-cost.html</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>

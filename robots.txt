@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hohilee-cmyk.github.io/nyangbaksa-deals/sitemap.xml
+Sitemap: https://nyangbaksa.kro.kr/sitemap.xml

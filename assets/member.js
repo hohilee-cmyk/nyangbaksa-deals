@@ -21,8 +21,8 @@
   var K_USER = 'nb_member_user_v1';
 
   var BASES = {
-    onfit: 'https://hohilee-cmyk.github.io/nyangbaksa-style/',
-    nyangbaksa: 'https://hohilee-cmyk.github.io/nyangbaksa-deals/'
+    onfit: 'https://onfit.kro.kr/',
+    nyangbaksa: 'https://nyangbaksa.kro.kr/'
   };
 
   var SITE = 'onfit';
