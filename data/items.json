@@ -1,8 +1,44 @@
 {
  "site": "냥박사 오늘의 특가",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "note": "가격은 confirmedDate에 직접 확인한 값입니다. items.json만 고치면 사이트 목록이 바로 바뀝니다.",
  "items": [
+  {
+   "id": "livingmate-plate-5",
+   "name": "리빙메이트 국산 먹방 손잡이 앞접시 세트, 식기 5종",
+   "price": 4560,
+   "origPrice": 7050,
+   "url": "https://link.coupang.com/a/jFPkEeCVWe",
+   "image": "assets/img/livingmate-plate-5.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-22",
+   "added": "2026-12-22",
+   "note": "쿠팡 로켓배송 · 로우차트·바닥가 역대 최저가(정가 7,050원) · 다사자/커뮤니티 조회 2,000+"
+  },
+  {
+   "id": "cj-matbam-80g-4",
+   "name": "CJ맛밤, 80g, 4개",
+   "price": 6210,
+   "origPrice": 8090,
+   "url": "https://link.coupang.com/a/jFPncoN0TI",
+   "image": "assets/img/cj-matbam.jpg",
+   "category": "식품",
+   "confirmedDate": "2026-12-22",
+   "added": "2026-12-22",
+   "note": "쿠팡 로켓배송 · 개당 1,553원 · 로우차트·폴센트·바이찬스 역대 최저가(평소 8,090원) · 퀘이사존/다사자 조회 622"
+  },
+  {
+   "id": "mms-crunchy-cookie-120g-3",
+   "name": "엠앤엠즈 크런치 쿠키, 120g, 3개",
+   "price": 6510,
+   "origPrice": 14040,
+   "url": "https://www.coupang.com/vp/products/9724660379?itemId=29105960832&vendorItemId=96030873051",
+   "image": "assets/img/mms-crunchy-cookie.jpg",
+   "category": "식품",
+   "confirmedDate": "2026-12-21",
+   "added": "2026-12-21",
+   "note": "쿠팡 · 와우쿠폰 적용가(쿠폰 전 14,040원) · 100g당 1,808원 · 아카라이브 조회 3,149(12/20)"
+  },
   {
    "id": "illi-arabica-colombia-capsule-21",
    "name": "일리 아라비카 셀렉션 콜롬비아 캡슐커피, 6.7g, 21개입, 1개",
@@ -28,6 +64,30 @@
    "note": "쿠팡 로켓배송 · 타이밍 역대 최저가(평균 21,898원) · 맘이베베 추천 38·댓글 11(12/20)"
   },
   {
+   "id": "ecopowertab-csg-40415-4m",
+   "name": "에코파워탭 순동 고용량 16A 개별스위치 멀티탭 4구 CSG-40415 + 안전커버, 4m, 1개",
+   "price": 14250,
+   "origPrice": 20000,
+   "url": "https://link.coupang.com/a/jFPsLokz4C",
+   "image": "assets/img/ecopowertab-4m.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-22",
+   "added": "2026-12-22",
+   "note": "쿠팡 로켓배송 · 역대가·타이밍 역대 최저가(평소 20,000원, 29%↓) · 네이버 카페 핫딜 공유"
+  },
+  {
+   "id": "pigeon-yellow-mimosa-3100-4",
+   "name": "피죤 레귤러 섬유유연제 옐로미모사 본품, 3.1L, 4개",
+   "price": 14710,
+   "origPrice": 17730,
+   "url": "https://link.coupang.com/a/jFPqYGUuS4",
+   "image": "assets/img/pigeon-yellow-mimosa.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-22",
+   "added": "2026-12-22",
+   "note": "쿠팡 로켓배송 · 와우회원가(일반 17,730원, 평균 17,037원) · 맘카페 줌마렐라 추천(12/22)"
+  },
+  {
    "id": "qcy-t13-pro-ht23",
    "name": "QCY T13 프로 (HT23) 블루투스 이어폰",
    "price": 17410,
@@ -38,42 +98,6 @@
    "confirmedDate": "2026-12-21",
    "added": "2026-12-21",
    "note": "쿠팡 무료배송 · ANC(노캔) · 화이트/블루 색상(블랙 종료) · 펨코 추천 15·댓글 95(12/20)"
-  },
-  {
-   "id": "kleenex-ultraclean-4ply-30roll",
-   "name": "크리넥스 4겹 천연펄프 울트라클린 고급롤화장지, 25m, 30개입, 1개",
-   "price": 17180,
-   "origPrice": 22900,
-   "url": "https://www.coupang.com/vp/products/8156855844?itemId=23240346231",
-   "image": "assets/img/kleenex-ultraclean-30roll.jpg",
-   "category": "생필품",
-   "confirmedDate": "2026-12-21",
-   "added": "2026-12-21",
-   "note": "쿠팡 골드박스 · 와우회원가(일반 22,900원) · 12/21 07:00까지 · 살때 관측 최저"
-  },
-  {
-   "id": "galaxy-buds-core-sm-r410",
-   "name": "삼성전자 갤럭시 버즈 코어 SM-R410 아랍어 버전",
-   "price": 49650,
-   "origPrice": null,
-   "url": "https://www.coupang.com/vp/products/8674824737?vendorItemId=94594791919",
-   "image": "assets/img/galaxy-buds-core.jpg",
-   "category": "생활가전",
-   "confirmedDate": "2026-12-21",
-   "added": "2026-12-21",
-   "note": "쿠팡 로켓직구 · 아랍어 버전 · SEOSA 12/21 49,650원 확인 · 펨코 추천 6·댓글 39"
-  },
-  {
-   "id": "mms-crunchy-cookie-120g-3",
-   "name": "엠앤엠즈 크런치 쿠키, 120g, 3개",
-   "price": 6510,
-   "origPrice": 14040,
-   "url": "https://www.coupang.com/vp/products/9724660379?itemId=29105960832&vendorItemId=96030873051",
-   "image": "assets/img/mms-crunchy-cookie.jpg",
-   "category": "식품",
-   "confirmedDate": "2026-12-21",
-   "added": "2026-12-21",
-   "note": "쿠팡 · 와우쿠폰 적용가(쿠폰 전 14,040원) · 100g당 1,808원 · 아카라이브 조회 3,149(12/20)"
   }
  ]
 }
