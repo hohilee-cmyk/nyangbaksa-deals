@@ -1,8 +1,44 @@
 {
  "site": "냥박사 오늘의 특가",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "note": "가격은 confirmedDate에 직접 확인한 값입니다. items.json만 고치면 사이트 목록이 바로 바뀝니다.",
  "items": [
+  {
+   "id": "yuhanrox-1800-2",
+   "name": "유한락스 멀티액션 레귤러, 1.8L, 2개",
+   "price": 7900,
+   "origPrice": 12770,
+   "url": "https://link.coupang.com/a/jHujI7FLhc",
+   "image": "assets/img/yuhanrox-1800-2.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-23",
+   "added": "2026-12-23",
+   "note": "쿠팡 골드박스 특가 · 와우회원가 7,900원(일반 9,760원 · 정가 12,770원) · 100ml당 219원"
+  },
+  {
+   "id": "shavas-sponge-16",
+   "name": "샤바스 국내제조 데일리 버블 광 수세미 세트 혼합색상, 8개입, 2개",
+   "price": 9680,
+   "origPrice": 18400,
+   "url": "https://link.coupang.com/a/jHupbLWGPI",
+   "image": "assets/img/shavas-sponge-16.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-23",
+   "added": "2026-12-23",
+   "note": "쿠팡 골드박스 특가 · 와우회원가 9,680원(일반 13,580원 · 정가 18,400원) · 개당 605원"
+  },
+  {
+   "id": "kkokkalcon-15",
+   "name": "롯데제과 꼬깔콘 군옥수수맛, 67g, 15개",
+   "price": 12090,
+   "origPrice": 15790,
+   "url": "https://link.coupang.com/a/jHuhDUl9fU",
+   "image": "assets/img/kkokkalcon-15.jpg",
+   "category": "식품",
+   "confirmedDate": "2026-12-23",
+   "added": "2026-12-23",
+   "note": "쿠팡 로켓배송 · 최근 3주 평균 15,790원 대비 23% 할인(로우차트 역대 최저가) · 개당 806원"
+  },
   {
    "id": "livingmate-plate-5",
    "name": "리빙메이트 국산 먹방 손잡이 앞접시 세트, 식기 5종",
@@ -26,42 +62,6 @@
    "confirmedDate": "2026-12-22",
    "added": "2026-12-22",
    "note": "쿠팡 로켓배송 · 개당 1,553원 · 로우차트·폴센트·바이찬스 역대 최저가(평소 8,090원) · 퀘이사존/다사자 조회 622"
-  },
-  {
-   "id": "mms-crunchy-cookie-120g-3",
-   "name": "엠앤엠즈 크런치 쿠키, 120g, 3개",
-   "price": 6510,
-   "origPrice": 14040,
-   "url": "https://www.coupang.com/vp/products/9724660379?itemId=29105960832&vendorItemId=96030873051",
-   "image": "assets/img/mms-crunchy-cookie.jpg",
-   "category": "식품",
-   "confirmedDate": "2026-12-21",
-   "added": "2026-12-21",
-   "note": "쿠팡 · 와우쿠폰 적용가(쿠폰 전 14,040원) · 100g당 1,808원 · 아카라이브 조회 3,149(12/20)"
-  },
-  {
-   "id": "illi-arabica-colombia-capsule-21",
-   "name": "일리 아라비카 셀렉션 콜롬비아 캡슐커피, 6.7g, 21개입, 1개",
-   "price": 8480,
-   "origPrice": 13050,
-   "url": "https://www.coupang.com/vp/products/143624?itemId=262629&vendorItemId=3000195298",
-   "image": "assets/img/illi-capsule.jpg",
-   "category": "식품",
-   "confirmedDate": "2026-12-21",
-   "added": "2026-12-21",
-   "note": "쿠팡 오늘의 핫딜 · 와우회원가(정가 13,050원) · 개당 404원 · 펨코 추천 5·댓글 8(12/20)"
-  },
-  {
-   "id": "queensense-daily-square-frypan-27",
-   "name": "퀸센스 데일리 사각 후라이팬, 그레이, 27cm, 1세트",
-   "price": 9900,
-   "origPrice": null,
-   "url": "https://www.coupang.com/vp/products/8135645916?itemId=21317367112&vendorItemId=90782192871",
-   "image": "assets/img/queensense-frypan-27.jpg",
-   "category": "생필품",
-   "confirmedDate": "2026-12-21",
-   "added": "2026-12-21",
-   "note": "쿠팡 로켓배송 · 타이밍 역대 최저가(평균 21,898원) · 맘이베베 추천 38·댓글 11(12/20)"
   },
   {
    "id": "ecopowertab-csg-40415-4m",
