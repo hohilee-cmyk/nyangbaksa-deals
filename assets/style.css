@@ -505,11 +505,9 @@ footer {
   color: var(--muted);
 }
 
-/* ── 메인 상단 제휴 고지(다이렉트 유입 대비 한 줄) ── */
+/* ── 메인 상단 제휴 고지(다이렉트 유입 대비 한 줄 — sticky 툴바 안이라 스크롤해도 보인다) ── */
 .aff-top {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 2px 16px 0;
+  margin: 0 0 6px;
   font-size: 11.5px;
   line-height: 1.5;
   color: var(--muted);
