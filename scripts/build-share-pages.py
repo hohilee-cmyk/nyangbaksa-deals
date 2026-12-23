@@ -127,6 +127,7 @@ def share_page(item: dict) -> str:
 </head>
 <body>
 <p>잠시 후 ‘{esc(name)}’ 특가로 이동합니다. <a href="{esc(target)}">바로 보기</a></p>
+<p>제휴 링크 구매 시 일정액의 수수료를 제공받습니다(구매가 동일).</p>
 </body>
 </html>
 """
