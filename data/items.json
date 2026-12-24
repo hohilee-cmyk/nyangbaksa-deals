@@ -1,6 +1,6 @@
 {
  "site": "냥박사 오늘의 특가",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "가격은 confirmedDate에 직접 확인한 값입니다. items.json만 고치면 사이트 목록이 바로 바뀝니다.",
  "items": [
   {
@@ -52,6 +52,18 @@
    "note": "쿠팡 골드박스 특가 · 와우회원가 7,900원(일반 9,760원 · 정가 12,770원) · 100ml당 219원"
   },
   {
+   "id": "reque-moracella-27l",
+   "name": "리큐 모락셀라 악취케어 실내건조 액체세제 일반용 드럼용, 1개, 2.7L",
+   "price": 8250,
+   "origPrice": 21900,
+   "url": "https://link.coupang.com/a/jKOMreGfYW",
+   "image": "assets/img/reque-moracella-27l.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 골드박스 · 와우회원가 8,250원(일반 12,900원 · 정가 21,900원, 62%↓) · 100ml당 306원 · 타이밍 역대 최저가 · 네이버 카페 coolnovo 핫딜"
+  },
+  {
    "id": "easyfree-blackkeep-750-10",
    "name": "이지앤프리 블랙킵 에디션 냉장고 정리 용기 750ml, 10개입, 1세트",
    "price": 8380,
@@ -76,6 +88,18 @@
    "note": "쿠팡 골드박스 특가 · 와우회원가 9,680원(일반 13,580원 · 정가 18,400원) · 개당 605원"
   },
   {
+   "id": "locknlock-bisfree-15l-2",
+   "name": "락앤락 비스프리 모듈러 직사각 밀폐용기, 2개, 1.5L",
+   "price": 9900,
+   "origPrice": 36900,
+   "url": "https://link.coupang.com/a/jKOwWuaWce",
+   "image": "assets/img/locknlock-bisfree-15l-2.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 골드박스 · 와우회원가 9,900원(일반 13,200원 · 정가 36,900원, 73%↓) · 세트당 4,950원 · 로켓배송 리뷰 9,999+"
+  },
+  {
    "id": "persil-lavender-26",
    "name": "퍼실 뉴 디스크 라벤더 플러스 캡슐세제, 26개입, 1개",
    "price": 11360,
@@ -98,6 +122,18 @@
    "confirmedDate": "2026-12-23",
    "added": "2026-12-23",
    "note": "쿠팡 로켓배송 · 최근 3주 평균 15,790원 대비 23% 할인(로우차트 역대 최저가) · 개당 806원"
+  },
+  {
+   "id": "sprite-zero-350-24",
+   "name": "스프라이트 제로 사이다, 350ml, 24개",
+   "price": 13900,
+   "origPrice": 23000,
+   "url": "https://link.coupang.com/a/jKOQGUK3qe",
+   "image": "assets/img/sprite-zero-350-24.jpg",
+   "category": "식품",
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 로켓배송 · 정가 23,000원 39%↓ · 350ml당 579원 · 로우차트 3주 평균 15,710원 대비 11%↓ · 에펨코리아 핫딜 12/25 06:26 추천 11"
   },
   {
    "id": "ecopowertab-csg-40415-4m",
