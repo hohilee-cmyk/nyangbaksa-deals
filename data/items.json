@@ -1,56 +1,8 @@
 {
  "site": "냥박사 오늘의 특가",
  "updated": "2026-12-25",
- "note": "가격은 confirmedDate에 직접 확인한 값입니다. items.json만 고치면 사이트 목록이 바로 바뀝니다.",
+ "note": "가격은 confirmedDate(2026-12-25)에 쿠팡에서 직접 확인한 값입니다. 2026-12-25 오늘 올라온 쿠팡 골드박스 특가 중 가격 기록상 최저가로 확인된 상품만 담았고, 지난 날짜 상품은 내렸습니다. items.json만 고치면 사이트 목록이 바로 바뀝니다.",
  "items": [
-  {
-   "id": "livingmate-plate-5",
-   "name": "리빙메이트 국산 먹방 손잡이 앞접시 세트, 식기 5종",
-   "price": 4560,
-   "origPrice": 7050,
-   "url": "https://link.coupang.com/a/jFPkEeCVWe",
-   "image": "assets/img/livingmate-plate-5.jpg",
-   "category": "생필품",
-   "confirmedDate": "2026-12-22",
-   "added": "2026-12-22",
-   "note": "쿠팡 로켓배송 · 로우차트·바닥가 역대 최저가(정가 7,050원) · 다사자/커뮤니티 조회 2,000+"
-  },
-  {
-   "id": "cj-matbam-80g-4",
-   "name": "CJ맛밤, 80g, 4개",
-   "price": 6210,
-   "origPrice": 8090,
-   "url": "https://link.coupang.com/a/jFPncoN0TI",
-   "image": "assets/img/cj-matbam.jpg",
-   "category": "식품",
-   "confirmedDate": "2026-12-22",
-   "added": "2026-12-22",
-   "note": "쿠팡 로켓배송 · 개당 1,553원 · 로우차트·폴센트·바이찬스 역대 최저가(평소 8,090원) · 퀘이사존/다사자 조회 622"
-  },
-  {
-   "id": "kitkat-f1-3p-3",
-   "name": "KitKat F1 초콜릿 3p, 36g, 3개",
-   "price": 6800,
-   "origPrice": 12300,
-   "url": "https://link.coupang.com/a/jI9mp89VCe",
-   "image": "assets/img/kitkat-f1-3p-3.png",
-   "category": "식품",
-   "confirmedDate": "2026-12-24",
-   "added": "2026-12-24",
-   "note": "쿠팡 골드박스 특가(1위) · 와우회원가 6,800원(일반 11,940원 · 정가 12,300원, 44%↓)"
-  },
-  {
-   "id": "yuhanrox-1800-2",
-   "name": "유한락스 멀티액션 레귤러, 1.8L, 2개",
-   "price": 7900,
-   "origPrice": 12770,
-   "url": "https://link.coupang.com/a/jHujI7FLhc",
-   "image": "assets/img/yuhanrox-1800-2.jpg",
-   "category": "생필품",
-   "confirmedDate": "2026-12-23",
-   "added": "2026-12-23",
-   "note": "쿠팡 골드박스 특가 · 와우회원가 7,900원(일반 9,760원 · 정가 12,770원) · 100ml당 219원"
-  },
   {
    "id": "reque-moracella-27l",
    "name": "리큐 모락셀라 악취케어 실내건조 액체세제 일반용 드럼용, 1개, 2.7L",
@@ -62,30 +14,6 @@
    "confirmedDate": "2026-12-25",
    "added": "2026-12-25",
    "note": "쿠팡 골드박스 · 와우회원가 8,250원(일반 12,900원 · 정가 21,900원, 62%↓) · 100ml당 306원 · 타이밍 역대 최저가 · 네이버 카페 coolnovo 핫딜"
-  },
-  {
-   "id": "easyfree-blackkeep-750-10",
-   "name": "이지앤프리 블랙킵 에디션 냉장고 정리 용기 750ml, 10개입, 1세트",
-   "price": 8380,
-   "origPrice": 17900,
-   "url": "https://link.coupang.com/a/jI9oJEnVL2",
-   "image": "assets/img/easyfree-blackkeep-750-10.jpg",
-   "category": "생필품",
-   "confirmedDate": "2026-12-24",
-   "added": "2026-12-24",
-   "note": "쿠팡 골드박스 특가 · 와우회원가 8,380원(일반 10,480원 · 정가 17,900원, 53%↓) · 개당 838원"
-  },
-  {
-   "id": "shavas-sponge-16",
-   "name": "샤바스 국내제조 데일리 버블 광 수세미 세트 혼합색상, 8개입, 2개",
-   "price": 9680,
-   "origPrice": 18400,
-   "url": "https://link.coupang.com/a/jHupbLWGPI",
-   "image": "assets/img/shavas-sponge-16.jpg",
-   "category": "생필품",
-   "confirmedDate": "2026-12-23",
-   "added": "2026-12-23",
-   "note": "쿠팡 골드박스 특가 · 와우회원가 9,680원(일반 13,580원 · 정가 18,400원) · 개당 605원"
   },
   {
    "id": "locknlock-bisfree-15l-2",
@@ -100,30 +28,6 @@
    "note": "쿠팡 골드박스 · 와우회원가 9,900원(일반 13,200원 · 정가 36,900원, 73%↓) · 세트당 4,950원 · 로켓배송 리뷰 9,999+"
   },
   {
-   "id": "persil-lavender-26",
-   "name": "퍼실 뉴 디스크 라벤더 플러스 캡슐세제, 26개입, 1개",
-   "price": 11360,
-   "origPrice": 32900,
-   "url": "https://link.coupang.com/a/jI9hv2uoQ8",
-   "image": "assets/img/persil-lavender-26.jpg",
-   "category": "생필품",
-   "confirmedDate": "2026-12-24",
-   "added": "2026-12-24",
-   "note": "쿠팡 로켓배송 · 와우할인가 11,360원(일반 15,150원 · 정가 32,900원, 65%↓) · 개당 437원"
-  },
-  {
-   "id": "kkokkalcon-15",
-   "name": "롯데제과 꼬깔콘 군옥수수맛, 67g, 15개",
-   "price": 12090,
-   "origPrice": 15790,
-   "url": "https://link.coupang.com/a/jHuhDUl9fU",
-   "image": "assets/img/kkokkalcon-15.jpg",
-   "category": "식품",
-   "confirmedDate": "2026-12-23",
-   "added": "2026-12-23",
-   "note": "쿠팡 로켓배송 · 최근 3주 평균 15,790원 대비 23% 할인(로우차트 역대 최저가) · 개당 806원"
-  },
-  {
    "id": "sprite-zero-350-24",
    "name": "스프라이트 제로 사이다, 350ml, 24개",
    "price": 13900,
@@ -136,28 +40,148 @@
    "note": "쿠팡 로켓배송 · 정가 23,000원 39%↓ · 350ml당 579원 · 로우차트 3주 평균 15,710원 대비 11%↓ · 에펨코리아 핫딜 12/25 06:26 추천 11"
   },
   {
-   "id": "ecopowertab-csg-40415-4m",
-   "name": "에코파워탭 순동 고용량 16A 개별스위치 멀티탭 4구 CSG-40415 + 안전커버, 4m, 1개",
-   "price": 14250,
-   "origPrice": 20000,
-   "url": "https://link.coupang.com/a/jFPsLokz4C",
-   "image": "assets/img/ecopowertab-4m.jpg",
+   "id": "modori-board",
+   "name": "모도리 깔끔 304 스텐 도마, 1개",
+   "price": 18700,
+   "origPrice": 76600,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9747118&pageKey=7774161761",
+   "image": "assets/img/modori-board.jpg",
    "category": "생필품",
-   "confirmedDate": "2026-12-22",
-   "added": "2026-12-22",
-   "note": "쿠팡 로켓배송 · 역대가·타이밍 역대 최저가(평소 20,000원, 29%↓) · 네이버 카페 핫딜 공유"
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 골드박스 오늘의 특가 · 가격 기록상 최저 · 와우 18,400원"
   },
   {
-   "id": "pigeon-yellow-mimosa-3100-4",
-   "name": "피죤 레귤러 섬유유연제 옐로미모사 본품, 3.1L, 4개",
-   "price": 14710,
-   "origPrice": 17730,
-   "url": "https://link.coupang.com/a/jFPqYGUuS4",
-   "image": "assets/img/pigeon-yellow-mimosa.jpg",
+   "id": "shinil-heater",
+   "name": "신일 2단 석영관히터, SEH-SY800CP, 아이보리",
+   "price": 23900,
+   "origPrice": 75600,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9747118&pageKey=8440518678",
+   "image": "assets/img/shinil-heater.jpg",
+   "category": "생활가전",
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 골드박스 오늘의 특가 · 가격 기록상 최저 · 와우 18,900원"
+  },
+  {
+   "id": "prog-nitrile-glove",
+   "name": "프로그 니트릴 장갑 M 흰색, 화이트, 1개",
+   "price": 9900,
+   "origPrice": 27300,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9747118&pageKey=6595897960",
+   "image": "assets/img/prog-nitrile-glove.jpg",
    "category": "생필품",
-   "confirmedDate": "2026-12-22",
-   "added": "2026-12-22",
-   "note": "쿠팡 로켓배송 · 와우회원가(일반 17,730원, 평균 17,037원) · 맘카페 줌마렐라 추천(12/22)"
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 골드박스 오늘의 특가 · 가격 기록상 최저 · 와우 7,700원"
+  },
+  {
+   "id": "amazing-oat",
+   "name": "매일유업 어메이징오트 오리지널 혼합음료, 190ml, 24개",
+   "price": 14200,
+   "origPrice": 36000,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9747118&pageKey=6330671687",
+   "image": "assets/img/amazing-oat.jpg",
+   "category": "식품",
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 골드박스 오늘의 특가 · 가격 기록상 최저 · 와우 10,650원"
+  },
+  {
+   "id": "pigeon-deodor",
+   "name": "피죤 스프레이 강력 섬유탈취제 옐로미모사, 430ml, 3개",
+   "price": 10900,
+   "origPrice": 26700,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9747118&pageKey=4842103286",
+   "image": "assets/img/pigeon-deodor.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 골드박스 오늘의 특가 · 가격 기록상 최저 · 와우 9,970원"
+  },
+  {
+   "id": "innerhome-glove",
+   "name": "이너홈 튼튼 니트릴 고무장갑, 화이트, 중(M), 3세트",
+   "price": 13500,
+   "origPrice": 32700,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9747118&pageKey=8415715262",
+   "image": "assets/img/innerhome-glove.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 골드박스 오늘의 특가 · 가격 기록상 최저 · 와우 10,400원"
+  },
+  {
+   "id": "shafi-marker",
+   "name": "샤피 크리에이티브 수성 아크릴 마커 총알팁, 1개, 5색",
+   "price": 8600,
+   "origPrice": 15900,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9747118&pageKey=9191849728",
+   "image": "assets/img/shafi-marker.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 골드박스 오늘의 특가 · 가격 기록상 최저 · 와우 6,880원"
+  },
+  {
+   "id": "roundlab-suncream",
+   "name": "라운드랩 1025 독도 톤업 선크림 SPF50+ PA++++, 1개, 50ml",
+   "price": 14000,
+   "origPrice": 25000,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9747118&pageKey=9672194334",
+   "image": "assets/img/roundlab-suncream.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 골드박스 오늘의 특가 · 가격 기록상 최저 · 와우 12,500원"
+  },
+  {
+   "id": "senka-cleansing",
+   "name": "센카 퍼펙트 휩 콜라겐 인 클렌징 폼, 120g, 2개",
+   "price": 12300,
+   "origPrice": 19400,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9747118&pageKey=7151226901",
+   "image": "assets/img/senka-cleansing.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 골드박스 오늘의 특가 · 가격 기록상 최저 · 와우 9,300원"
+  },
+  {
+   "id": "lecaf-neckwarmer",
+   "name": "르까프 방한 스트링 넥워머 LE6O005BLK, 블랙, 1개",
+   "price": 11900,
+   "origPrice": 19000,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9747118&pageKey=9775241266",
+   "image": "assets/img/lecaf-neckwarmer.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 골드박스 오늘의 특가 · 가격 기록상 최저 · 와우 5,950원"
+  },
+  {
+   "id": "grilled-egg",
+   "name": "해썹인증 파손보장 맥반석 찜질방 구운계란 대란 훈제란, 1개, 30구",
+   "price": 11300,
+   "origPrice": 17900,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9747118&pageKey=9288246057",
+   "image": "assets/img/grilled-egg.jpg",
+   "category": "식품",
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 골드박스 오늘의 특가 · 가격 기록상 최저 · 와우 10,490원"
+  },
+  {
+   "id": "sistema-container",
+   "name": "Sistema 시스테마 Klip It 모듈러 밀폐용기 틸 9p, 1세트, 400ml x 2p +200ml x 4p +2L + 1L x 2p",
+   "price": 29900,
+   "origPrice": 44400,
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9747118&pageKey=8921361040",
+   "image": "assets/img/sistema-container.jpg",
+   "category": "생필품",
+   "confirmedDate": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "쿠팡 골드박스 오늘의 특가 · 가격 기록상 최저 · 와우 22,420원"
   }
  ]
 }
