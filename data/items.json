@@ -1,20 +1,8 @@
 {
  "site": "냥박사 오늘의 특가",
  "updated": "2026-12-29",
- "note": "가격은 confirmedDate에 쿠팡에서 직접 확인한 값입니다. 2026-12-29 오늘 확인한 쿠팡 골드박스 특가 4종을 새로 담았습니다. items.json만 고치면 사이트 목록이 바로 바뀝니다.",
+ "note": "가격은 confirmedDate에 쿠팡에서 직접 확인한 값입니다. 2026-12-29 오전 12/28 골드박스 특가 4종은 07:00 골드박스 전환으로 특가가 종료되어 내렸습니다. items.json만 고치면 사이트 목록이 바로 바뀝니다.",
  "items": [
-  {
-   "id": "persil-gel-drum-18l",
-   "name": "퍼실 딥클린 초미세세탁 파워젤 드럼용 액체세제 리필, 1개, 1.8L",
-   "price": 6740,
-   "origPrice": 21200,
-   "url": "https://link.coupang.com/a/jRsFWRgZqu",
-   "image": "assets/img/persil-gel-drum-18l.jpg",
-   "category": "생필품",
-   "confirmedDate": "2026-12-29",
-   "added": "2026-12-29",
-   "note": "쿠팡 골드박스 · 와우회원가 6,740원(일반 10,700원 · 정가 21,200원, 68%↓) · 100ml당 374원 · 로우차트 현재가 10,700원 · 리뷰 8,553"
-  },
   {
    "id": "reque-moracella-27l",
    "name": "리큐 모락셀라 악취케어 실내건조 액체세제 일반용 드럼용, 1개, 2.7L",
@@ -26,18 +14,6 @@
    "confirmedDate": "2026-12-25",
    "added": "2026-12-25",
    "note": "쿠팡 골드박스 · 와우회원가 8,250원(일반 12,900원 · 정가 21,900원, 62%↓) · 100ml당 306원 · 타이밍 역대 최저가 · 네이버 카페 coolnovo 핫딜"
-  },
-  {
-   "id": "duracell-aa-12",
-   "name": "듀라셀 알카라인 딜리버리팩 AA 건전지, 12개입, 1개",
-   "price": 8310,
-   "origPrice": 12990,
-   "url": "https://link.coupang.com/a/jRsARPJ2w8",
-   "image": "assets/img/duracell-aa-12.jpg",
-   "category": "생필품",
-   "confirmedDate": "2026-12-29",
-   "added": "2026-12-29",
-   "note": "쿠팡 골드박스 · 와우회원가 8,310원(일반 11,880원 · 정가 12,990원, 36%↓) · 개당 693원 · 리뷰 9,999+ · 에펨코리아 12/28 11:39"
   },
   {
    "id": "shafi-marker",
@@ -172,18 +148,6 @@
    "note": "쿠팡 골드박스 오늘의 특가 · 가격 기록상 최저 · 와우 10,650원"
   },
   {
-   "id": "mantu-shelf-4tier",
-   "name": "MANTU 3단/4단/5단 원터치 접이식 이동가능 철제 스탠드 선반, 4단, 블랙",
-   "price": 16990,
-   "origPrice": 21960,
-   "url": "https://link.coupang.com/a/jRsDMjJfPg",
-   "image": "assets/img/mantu-shelf-4tier.jpg",
-   "category": "생필품",
-   "confirmedDate": "2026-12-29",
-   "added": "2026-12-29",
-   "note": "쿠팡 골드박스 · 와우회원가 16,990원(일반 19,760원 · 정가 21,960원, 10%↓) · 골드박스 역대 최저 · 리뷰 4.5(5,670) · 에펨코리아 12/28 09:02"
-  },
-  {
    "id": "modori-board",
    "name": "모도리 깔끔 304 스텐 도마, 1개",
    "price": 18700,
@@ -194,18 +158,6 @@
    "confirmedDate": "2026-12-25",
    "added": "2026-12-25",
    "note": "쿠팡 골드박스 오늘의 특가 · 가격 기록상 최저 · 와우 18,400원"
-  },
-  {
-   "id": "poladore-neck-pillow-2p",
-   "name": "폴라도레 1+1 목편한 경추 베개 인체공학 사계절 꿀잠 수면 배개, 2개, 아이보리",
-   "price": 18900,
-   "origPrice": 65800,
-   "url": "https://link.coupang.com/a/jRsH3Go46K",
-   "image": "assets/img/poladore-neck-pillow-2p.jpg",
-   "category": "생필품",
-   "confirmedDate": "2026-12-29",
-   "added": "2026-12-29",
-   "note": "쿠팡 골드박스 · 와우회원가 18,900원(일반 24,850원 · 정가 65,800원, 62%↓) · 1개당 9,450원 · 리뷰 4.5(470) · 뽐뿌 759308 + 개드립 2출처"
   },
   {
    "id": "shinil-heater",
